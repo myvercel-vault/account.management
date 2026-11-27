@@ -1,3 +1,6 @@
+### Fail `.env.example` (Selamat Commit)
+
+```env
 2026-11-27T18:55:48.163Z | com.apple.networkextension | _ | NOTICE | Using interface name utun4
 2026-11-27T18:55:48.163Z | com.apple.networkextension | _ | NOTICE | Created a new NEVirtualInterface "utun4" from socket
 2026-11-27T18:55:48.164Z | com.apple.networkextension | _ | NOTICE | [Extension ch.protonmail.vpn.WireGuardiOS-Extension]: Calling startTunnelWithOptions with options 0x1344c0b60
@@ -478,4 +481,12 @@
     ds:0
 )
 2026-11-27T19:29:19.541Z | ch.protonmail.vpn.ProTUN-Extension | Provider | INFO | Received incoming message from app of 92 bytes
-2026-11-27T19:29:19.541Z | ch.protonmail.vpn.ProTUN-Extension | Provider | INFO | Received request of type: flushLogsToFile
+
+```
+
+> ⚠️ **Jangan paste secret sebenar dalam chat / README / GitHub.** Kalau dah terdedah, terus rotate: Neon password, R2 token, `JWT_SECRET`.
+
+---
+
+
+
